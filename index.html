@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div id="container">
+        <div id="lewy_div">
+            <div id="login_div" class="hide">
+                <form id="login_form">
+                    <label for="login_email">Podaj e-mail</label> <input type="email" id="login_email">
+                    <label for="login_password">Podaj hasło</label> <span class="inp_check"> <input type="password" id="login_password"> <input type="checkbox" id="check_login"> </span>
+                    <button id="login_button" type="button">Zaloguj się</button>
+                    
+                </form>
+                <ul id="login_ul"></ul>
+            </div>
+
+            <div id="create_div" class="active">
+                <form id="create_form">
+                    <label for="create_imie">podaj imię</label> <input type="text" id="create_imie">
+                    <label for="create_nazwisko">podaj nazwisko</label> <input type="text" id="create_nazwisko">
+                    <label for="create_email">podaj e-mail</label> <input type="email" id="create_email">
+                    <label for="create_password">stwórz hasło</label> <span class="inp_check"> <input type="password" id="create_password"> <input type="checkbox" id="check_create"> </span>
+                    <button id="create_button" type="button">Utwórz konto</button>
+                    
+                </form>
+                <ul id="create_ul"></ul>
+            
+            </div>
+        <div id="zalogowano" class="hide">
+            <h1>Zalogowano</h1>
+            <button id="wyloguj_btn">Wyloguj się</button>
+        </div>            
+        </div>
+
+        <div id="prawy_div">
+            <button id="stworz_btn">Utwórz konto</button>
+            <button id="login_btn">Zaloguj się</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
